@@ -1,0 +1,210 @@
+/*Estilos Generales*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor para las Tarjetas */
+
+.contenedor {
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow:none;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/*Tarjeta base*/
+
+.tarjeta {
+    width: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.30);
+    background-color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s;
+}
+
+
+/* Imagenes */
+
+.imagen-area {
+    background-color: #fafafa;
+    width: 100%;
+    height: 160px;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-area img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.imagen-fondo {
+    background-color:#f4f3f3;
+    width:130px;
+    height:100px;
+    position: relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.imagen-fondo img{
+    width:250px;
+    position:absolute;
+    top:-14px;
+}
+
+/* Punto de color en la esquina inferior izquierda */
+.punto {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+}
+
+
+/* Info del producto */
+
+.info {
+    padding: 16px 10px 0 10px;
+    width: 100%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.marca {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.descripcion {
+    font-size: 11px;
+    color: #999;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.precio {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    /* La transición suaviza el cambio de color en el hover */
+    transition: color 0.3s;
+}
+
+.estrellas {
+    font-size: 14px;
+    color: #ffc107;
+    margin-bottom: 14px;
+}
+
+
+/* Boton */
+
+.boton {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+
+/* Color de cada Tarjeta */
+
+/* Tarjeta Morada */
+.tarjeta-morada .punto { 
+    background-color: #c399cc; 
+}
+
+.tarjeta-morada .precio { 
+    color: #c399cc; 
+}
+
+.tarjeta-morada .boton { 
+    background-color: #c399cc; 
+}
+
+/* Tarjeta roja */
+.tarjeta-roja .punto { 
+    background-color: #dc2828; 
+}
+
+.tarjeta-roja .precio { 
+    color: #dc2828; 
+}
+
+.tarjeta-roja .boton { 
+    background-color: #dc2828; 
+}
+
+/* Tarjeta amarilla */
+.tarjeta-amarilla .punto { 
+    background-color: #ffb300; 
+}
+
+.tarjeta-amarilla .precio { 
+    color: #ffb300; 
+}
+.tarjeta-amarilla .boton { 
+    background-color: #ffb300; 
+}
+
+
+/* Hover: cambia color de boton y precio */
+
+/* Al pasar el mouse sobre cualquier tarjeta, el boton y el precio cambian a azul */
+
+.tarjeta:hover{
+    transform: translateY(-5px);
+}
+
+.tarjeta:hover .boton  { 
+    background-color: #1565c0; 
+}
+
+.tarjeta:hover .precio { 
+    color: #1565c0; 
+}
